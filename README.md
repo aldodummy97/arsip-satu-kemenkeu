@@ -1,4 +1,4 @@
-# Arsiper Sakem
+# Arsiper Satu Kemenkeu
 
 Ekstensi Chrome untuk mengarsipkan surat masuk di Satu Kemenkeu (Sakem) secara otomatis. Cukup tekan **Start** sekali. Ekstensi akan memilih surat, mengeklik **Arsipkan**, lalu mengonfirmasi **Simpan** untuk setiap kelompok surat hingga selesai.
 
