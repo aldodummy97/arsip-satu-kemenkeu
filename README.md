@@ -1,4 +1,4 @@
-![Arsiper Sakem v2.0 — Ekstensi Chrome untuk Satu Kemenkeu. Ilustrasi progres pengarsipan.](Sakem-Blue.png)
+![Arsiper Sakem v2.0 — Ekstensi Chrome untuk Satu Kemenkeu. Ilustrasi progres pengarsipan.](https://raw.githubusercontent.com/aldodummy97/arsip-satu-kemenkeu/11e1b5bcd1514c37a6db69ac2dd48462ea491983/Sakem-Blue.png)
 
 **[Unduh v2.0 (ZIP)](https://github.com/aldodummy97/arsip-satu-kemenkeu/raw/refs/heads/main/arsip-satu-extension-v2_0.zip)** · [Instalasi](#instalasi) · [Cara pakai](#cara-pakai) · [Pantau progres](#pantau-progres) · [Riwayat versi](#riwayat-versi)
 
