@@ -1,51 +1,38 @@
-# Arsiper Satu Kemenkeu
+![Arsiper Sakem v2.0 — Ekstensi Chrome untuk Satu Kemenkeu. Ilustrasi progres pengarsipan.](Sakem-Blue.png)
 
-Ekstensi Chrome untuk mengarsipkan surat masuk di Satu Kemenkeu (Sakem) secara otomatis. Cukup tekan **Start** sekali. Ekstensi akan memilih surat, mengeklik **Arsipkan**, lalu mengonfirmasi **Simpan** untuk setiap kelompok surat hingga selesai.
+**[Unduh v2.0 (ZIP)](https://github.com/aldodummy97/arsip-satu-kemenkeu/raw/refs/heads/main/arsip-satu-extension-v2_0.zip)** · [Instalasi](#instalasi) · [Cara pakai](#cara-pakai) · [Pantau progres](#pantau-progres) · [Riwayat versi](#riwayat-versi)
 
-**[Unduh Arsiper Sakem v2.0 (ZIP)](https://github.com/aldodummy97/arsip-satu-kemenkeu/raw/refs/heads/main/arsip-satu-extension-v2_0.zip)** · [Instalasi](#instalasi) · [Cara pakai](#cara-pakai) · [Riwayat versi](#riwayat-versi)
+**Arsiper Satu Kemenkeu** mengarsipkan surat masuk secara otomatis. Tekan **Start** sekali untuk memulai. Arsiper Sakem mencentang surat, memilih **Arsipkan**, lalu menekan **Simpan** hingga proses selesai.
 
-> [!IMPORTANT]
-> Untuk penggunaan internal. Versi 2.0 menggunakan Manifest V3 dan dirancang untuk tampilan Sakem 2025 ke atas. Tampilan sebelum 2025 tidak didukung.
+**Untuk penggunaan internal** · Chrome Manifest V3 · Tampilan Sakem 2025 atau lebih baru
 
 ## Instalasi
 
-1. Unduh ZIP dari tautan di atas, lalu ekstrak ke folder permanen. Biarkan folder tersebut tetap di tempatnya selama ekstensi digunakan.
-2. Buka `chrome://extensions` di bilah alamat Chrome.
-3. Aktifkan **Developer mode** di pojok kanan atas.
-4. Klik **Load unpacked**, lalu pilih folder hasil ekstraksi yang berisi `manifest.json`.
+1. Ekstrak ZIP ke folder permanen. Biarkan folder tetap di sana selama ekstensi digunakan.
+2. Buka `chrome://extensions` di Chrome dan aktifkan **Developer mode**.
+3. Klik **Load unpacked**, lalu pilih folder yang berisi `manifest.json`.
 
 ## Cara pakai
 
-1. Buka **Surat Masuk** di Sakem dan periksa daftar surat yang akan diarsipkan.
-2. Buka **Arsiper Sakem** dari menu ekstensi Chrome. Untuk penggunaan pertama, gunakan jeda bawaan **2.000 ms**.
-3. Tekan **Start**. Pantau jumlah surat yang sudah diproses (**Processed**) dan yang tersisa (**Remaining**).
-4. Tunggu hingga selesai atau tekan **Stop** untuk menghentikan proses. Periksa hasilnya di Sakem.
+> **Periksa daftar surat sebelum menekan Start.** Ekstensi memilih semua surat dalam setiap kelompok dan mengonfirmasi penyimpanan secara otomatis.
 
-> [!WARNING]
-> Ekstensi mencentang semua surat dalam setiap kelompok dan mengonfirmasi penyimpanan secara otomatis. Jika ada surat yang masih perlu ditindaklanjuti, periksa kembali daftar sebelum menekan **Start**.
+1. Buka **Surat Masuk** di Sakem, lalu pilih **Arsiper Sakem** dari menu ekstensi Chrome.
+2. Gunakan jeda bawaan **2.000 ms** untuk percobaan pertama, lalu tekan **Start**.
+3. Pantau proses hingga selesai atau tekan **Stop** untuk berhenti. Periksa hasilnya di Sakem.
 
-## Pemantauan dan pengaturan
+## Pantau progres
 
-| Fitur | Cara kerja |
+| Indikator | Cara membacanya |
 | --- | --- |
-| Indikator tahap | Menampilkan urutan **Centang → Arsipkan → Simpan**. Kuning menandai tahap aktif dan hijau menandai tahap selesai. |
-| Penghitung surat | Membaca jumlah total dari teks “dari X” pada navigasi halaman untuk menghitung surat yang diproses dan tersisa. |
-| Activity Log | Mencatat waktu, tindakan, dan hasil setiap kelompok surat selama proses berlangsung. |
-| Custom Delay | Mengatur jeda antartindakan dalam milidetik. Jika halaman lambat merespons, coba perpanjang jeda. |
-| Auto Recovery | Mencoba kembali secara otomatis setelah lima siklus tanpa kemajuan. |
+| **Processed / Remaining** | Jumlah surat yang sudah diproses dan yang tersisa, berdasarkan total pada navigasi halaman. |
+| **Stage Indicator** | Kuning menandai tahap aktif. Hijau berarti tahap tersebut selesai. |
+| **Activity Log** | Catatan waktu, tindakan, dan hasil setiap kelompok surat. |
+
+**Proses tersendat?** Ekstensi mencoba kembali setelah lima siklus tanpa kemajuan. Jika halaman lambat merespons, tekan **Stop**, perpanjang **Custom Delay**, lalu periksa daftar surat sebelum memulai lagi.
 
 ## Riwayat versi
 
-### v2.0
-
-- Menyesuaikan alur pengarsipan dengan tampilan Sakem 2025 dan mendeteksi dialog **Simpan** secara otomatis.
-- Memperbaiki penghitung yang tidak diperbarui atau keliru membaca angka dari tab **Disposisi**.
-- Menambahkan indikator tahap, bilah progres, dan warna log berdasarkan jenis pesan.
-
-### v1.7
-
-Versi awal untuk tampilan lama Sakem, dengan pengarsipan otomatis, penghitung surat, dan log aktivitas.
-
----
+- **v2.0** — Mendukung tampilan Sakem 2025, mendeteksi dialog **Simpan**, dan memperbaiki penghitungan surat agar tidak mengambil angka dari tab Disposisi. Menambahkan indikator tahap, bilah progres, dan log berwarna.
+- **v1.7** — Versi awal untuk tampilan lama Sakem dengan pengarsipan otomatis, penghitung surat, dan log aktivitas.
 
 Dikembangkan oleh [Aldo Wicaks](https://github.com/aldodummy97).
